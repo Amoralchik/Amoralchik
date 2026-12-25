@@ -19,12 +19,12 @@ Belgium · remote-friendly · CET/CEST · 🟢 **Open to work**
 
 I build the whole thing, front to back, from an empty folder to a store listing, a live site or a bot running on real servers. Then I keep polishing until it squeaks.
 
-Lately that means Discord bots with a dashboard, self-hosted AI apps, and browser extensions that fix what browsers got wrong.
+Lately that means Discord bots with a dashboard, self-hosted AI agents, and browser extensions that fix what browsers got wrong.
 
 | | |
 |---|---|
 | **5 years** | shipping web software |
-| **8 merged PRs** | upstream at Expensify, Zen Browser and Rosé Pine |
+| **9 merged PRs** | upstream at Expensify, Zen Browser, Rosé Pine and Orca |
 | **1.1k+ commits** | on Rem, built and run solo |
 | **2 stores** | Chrome Web Store and Firefox Add-ons |
 
@@ -48,17 +48,36 @@ My biggest project: a Discord bot with its own live dashboard, built and run sol
 
 `TypeScript` `discord.js` `Gemini` `PostgreSQL` · **[Add Rem to your server →](https://rem.amochi.dev)** (free, every feature included)
 
-### 🌳 rpchat: self-hosted AI roleplay where no reply is ever lost
+### 🐦 [Wren](https://github.com/Amoralchik/wren): a tiny personal agent for one server and one person
 
-Conversations are stored as trees, so you can regenerate or fork any message without losing a branch.
+Message her on Telegram or in the terminal; she works in the background and reports back.
 
-`TypeScript` `React` `Hono` `SQLite` · *private for now*
+- **Investigates:** long tasks that end in a written report and survive restarts
+- **Watches:** scheduled checks that stay silent until something changes
+- **Asks first:** nothing is remembered or changed until you approve it
 
-### 👗 Outfit Edit: a stylist that reads photos
+One Rust binary, one SQLite file, no open ports. Early days, developed in the open.
 
-Send one photo of one piece of clothing and get three outfits back.
+`Rust` `SQLite` `Telegram` `OpenAI-compatible APIs`
 
-`TypeScript` `Next.js` `Prisma` `Gemini` · *private for now*
+### ⌨️ [Endless Write](https://github.com/Amoralchik/endless-write): phone-style typing help for Windows
+
+Word suggestions and typo fixes in any text box, including apps where the Windows ones don't work, such as Discord.
+
+- **Offline:** suggestions and fixes run on your PC; AI rewriting is optional
+- **Fixes whole messages:** one shortcut checks typos, mixed-up words and missing commas before you send
+- **Knows your layout:** typed `ghbdtn`? It offers *привет* and switches the keyboard for you
+
+`C#` `Windows` · **[Download →](https://github.com/Amoralchik/endless-write/releases/latest)**
+
+### 🎬 [Fake Fullscreen](https://github.com/Amoralchik/fake-fullscreen): theater mode that fills just the tab
+
+Put any HTML5 video in a borderless view inside its own tab. Built for split-view browsing: one pane is the video, the others stay yours.
+
+- **Works widely:** YouTube, Vimeo, direct video files, embedded players and Shadow DOM
+- **Keeps the controls:** the player's own seek bar, volume and settings still work
+
+`JavaScript` `WebExtensions` `MV3` · **[Try the demo](https://theater.amochi.dev/#demo)** · [Chrome](https://chromewebstore.google.com/detail/fake-fullscreen-%E2%80%93-theater/mbnoeaojecgjfpkgmkbnekfgkohiapbi) · [Firefox](https://addons.mozilla.org/en-US/firefox/addon/fake-fullscreen-theater-mode/)
 
 ---
 
@@ -66,9 +85,10 @@ Send one photo of one piece of clothing and get three outfits back.
 
 | Project | What it is | Stack | Links |
 |---|---|---|---|
-| 🎬 [**Fake Fullscreen**](https://github.com/Amoralchik/fake-fullscreen) | Theater mode for any HTML5 video that fills just its tab. Built for split-view browsing | JS · WebExtensions · MV3 | [Chrome](https://chromewebstore.google.com/detail/fake-fullscreen-%E2%80%93-theater/mbnoeaojecgjfpkgmkbnekfgkohiapbi) · [Firefox](https://addons.mozilla.org/en-US/firefox/addon/fake-fullscreen-theater-mode/) |
 | 🌄 [**Home**](https://github.com/Amoralchik/homepage) | Pixel-art new tab page: a sky that follows your clock, live weather and a keyboard-first omnibox | Vanilla JS · Canvas · zero deps | [Live demo](https://amoralchik.github.io/homepage/) |
 | 💰 [**BuildShop**](https://github.com/Amoralchik/poe-build-shop) | Path of Exile toolkit: paste a PoB build and get the bill, plus live market prices and farming and crafting guides | Vanilla JS · GitHub Actions | [Open it](https://amoralchik.github.io/poe-build-shop/) |
+| 🇳🇱 [**Dutch Lab**](https://github.com/Amoralchik/dutch-learning-lab) | Dutch A1–A2 practice: eleven games, honest scoring and spaced repetition. No account, works offline | React · TypeScript | [About](https://amochi.dev/dutch-lab/) |
+| 🧱 [**AMO/UI**](https://github.com/Amoralchik/amo-ui) | React UI library: huge condensed type, tiny mono metadata, one loud accent. Zero runtime dependencies | React · TypeScript · CSS | [Releases](https://github.com/Amoralchik/amo-ui/releases) |
 | 🔫 [**PUNKGUN**](https://github.com/Amoralchik/punkgun) | Fast, lethal top-down cyberpunk contract shooter for the browser. Every texture and sound is procedural | TypeScript · Three.js | [About](https://amochi.dev/punkgun/) |
 | 📌 [**Split View Pin**](https://github.com/Amoralchik/zen-split-view-pin) | Zen Browser mod: pin a split-view panel so it stays visible while you switch tabs | JS · Sine / fx-autoconfig | [About](https://amochi.dev/split-view-pin/) |
 | 🧰 [**amo-dsh-plugins**](https://github.com/Amoralchik/amo-dsh-plugins) | My own tools, bolted onto an AI coding harness | TypeScript | |
@@ -94,10 +114,11 @@ Send one photo of one piece of clothing and get three outfits back.
 
 ## ✅ Open source that actually merged
 
-8 pull requests reviewed, accepted and shipped by other teams.
+9 pull requests reviewed, accepted and shipped by other teams.
 
 | Project | Pull request |
 |---|---|
+| **Orca** | [#47180](https://github.com/stablyai/orca/pull/47180): show Mistral Vibe monthly budget in the status bar and accounts |
 | **Expensify/App** | [#56602](https://github.com/Expensify/App/pull/56602): clickable emoji for expense task |
 | **Expensify/App** | [#55222](https://github.com/Expensify/App/pull/55222): clickable custom emoji support for onboarding task |
 | **Expensify/App** | [#36477](https://github.com/Expensify/App/pull/36477): fix infinite skeleton loading when a member is removed from a workspace |
@@ -111,7 +132,7 @@ Send one photo of one piece of clothing and get three outfits back.
 ## 🛠️ Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,php,rust,python,ruby&theme=dark" alt="Languages: TypeScript, JavaScript, PHP, Rust, Python, Ruby" /><br/>
+  <img src="https://skillicons.dev/icons?i=ts,js,rust,php,cs,python,ruby&theme=dark" alt="Languages: TypeScript, JavaScript, Rust, PHP, C#, Python, Ruby" /><br/>
   <img src="https://skillicons.dev/icons?i=react,vue,nextjs,vite,threejs&theme=dark" alt="Frontend: React, Vue, Next.js, Vite, Three.js" /><br/>
   <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,laravel,rails&theme=dark" alt="Backend: Node.js, NestJS, Express, Laravel, Rails" /><br/>
   <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite,prisma,docker,git,linux&theme=dark" alt="Data and tooling: PostgreSQL, MySQL, MongoDB, SQLite, Prisma, Docker, Git, Linux" />
@@ -119,7 +140,7 @@ Send one photo of one piece of clothing and get three outfits back.
 
 | Area | Tools |
 |---|---|
-| **Languages** | TypeScript everywhere · JavaScript · PHP · Rust · Python · Ruby |
+| **Languages** | TypeScript everywhere · JavaScript · Rust · PHP · C# · Python · Ruby |
 | **Frontend** | React · Vue 3 · Next.js · Vite · Blade · Three.js |
 | **Backend** | Node.js (NestJS, Express, Hono) · Rails · Laravel |
 | **Data** | PostgreSQL · MySQL · MongoDB · SQLite · Prisma |
